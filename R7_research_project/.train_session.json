@@ -1,0 +1,46 @@
+{
+  "project_dir": "C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/R7_research_project",
+  "image_dir": "C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/train",
+  "labels_dir": "C:\\Users\\Kawai_Lab\\Documents\\12 create_datasets_ver3\\bdd100k_images_100k\\100k\\labels",
+  "current_image_index": 3,
+  "boxes": {
+    "0": {
+      "coords": [
+        568,
+        334,
+        640,
+        390
+      ],
+      "class_id": 1,
+      "items": {
+        "box": 105,
+        "text": 106,
+        "index_bg": 107,
+        "index_text": 108
+      }
+    }
+  },
+  "undo_stack": [
+    {
+      "0": {
+        "coords": [
+          568,
+          334,
+          640,
+          390
+        ],
+        "class_id": 1,
+        "items": {}
+      }
+    }
+  ],
+  "redo_stack": [],
+  "approval_status": {},
+  "options": {
+    "line_width": 2,
+    "font_size": 12,
+    "log_lines": 4,
+    "target_count": 0,
+    "progress_style": "bar"
+  }
+}

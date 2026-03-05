@@ -1,0 +1,2 @@
+app_ui_v3.py, event_handlers-v3.py
+で基本機能はすべて完成＆動作安定

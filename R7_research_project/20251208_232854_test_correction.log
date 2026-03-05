@@ -1,0 +1,9 @@
+[23:28:55] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd3723ea-d424fe8a.jpg
+[23:28:56] モード開始: correction (対象: 2枚)
+[23:28:58] ボックス 1 のクラスを変更しました。
+[23:28:58] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd3723ea-d424fe8a.txt
+[23:28:58] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d7886cd2-c5bdffd7.jpg
+[23:29:01] ボックス 1 のクラスを変更しました。
+[23:29:01] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d7886cd2-c5bdffd7.txt
+[23:29:03] プロジェクトを途中保存しました: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/R7_research_project\.test_session.json
+[23:29:04] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d7886cd2-c5bdffd7.txt

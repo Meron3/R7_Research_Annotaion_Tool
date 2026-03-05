@@ -1,0 +1,19 @@
+[09:15:51] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8b8e881-449e467b.jpg
+[09:15:51] 前回の作業状態を復元しました (annotation): C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/R7_research_project\.test_session.json
+[09:16:09] 自動保存間隔を 5分 に設定しました。
+[09:16:15] 新規ボックス (approaching) を追加しました。
+[09:16:19] 新規ボックス (not_approaching) を追加しました。
+[09:16:20] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8b8e881-449e467b.txt
+[09:16:20] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8b8e881-449e467b.txt
+[09:16:20] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8b97ba3-d3b75ac4.jpg
+[09:16:26] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8b97ba3-d3b75ac4.txt
+[09:16:26] ★目標達成！Congratulations!★
+[09:16:26] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8b97ba3-d3b75ac4.txt
+[09:16:26] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8bb01cc-558b9295.jpg
+[09:16:43] 新規ボックス (not_approaching) を追加しました。
+[09:16:45] 新規ボックス (not_approaching) を追加しました。
+[09:16:48] 新規ボックス (not_approaching) を追加しました。
+[09:16:48] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8bb01cc-558b9295.txt
+[09:16:49] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8bb01cc-558b9295.txt
+[09:16:49] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8bb01cc-579b6b58.jpg
+[09:16:51] プロジェクトを途中保存しました: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/R7_research_project\.test_session.json

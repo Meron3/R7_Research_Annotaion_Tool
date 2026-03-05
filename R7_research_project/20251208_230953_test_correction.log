@@ -1,0 +1,347 @@
+[23:09:54] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd3635f6-504c191f.jpg
+[23:09:54] モード開始: correction (対象: 105枚)
+[23:10:03] 自動保存間隔を 5分 に設定しました。
+[23:10:08] ボックスを削除しました。
+[23:10:09] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd3635f6-504c191f.txt
+[23:10:09] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd3723ea-245f4007.jpg
+[23:10:18] ボックスを削除しました。
+[23:10:19] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd3723ea-245f4007.txt
+[23:10:19] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd3723ea-d424fe8a.jpg
+[23:10:22] ボックスを削除しました。
+[23:10:23] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd3723ea-d424fe8a.txt
+[23:10:23] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd44819d-e0e2c637.jpg
+[23:10:26] ボックスを削除しました。
+[23:10:26] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd44819d-e0e2c637.txt
+[23:10:26] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd44d512-9a696073.jpg
+[23:10:29] ボックスを削除しました。
+[23:10:29] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd44d512-9a696073.txt
+[23:10:29] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd4ac25c-61a9eb11.jpg
+[23:10:32] ボックスを削除しました。
+[23:10:37] ボックスを削除しました。
+[23:10:39] ボックスを削除しました。
+[23:10:39] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd4ac25c-61a9eb11.txt
+[23:10:39] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd4bf816-c2f9bf78.jpg
+[23:10:55] ボックスを削除しました。
+[23:10:56] ボックスを削除しました。
+[23:10:59] 新規ボックス (approaching) を追加しました。
+[23:11:00] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd4bf816-c2f9bf78.txt
+[23:11:00] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd4deee2-9670ca86.jpg
+[23:11:03] ボックスを削除しました。
+[23:11:04] ボックスを削除しました。
+[23:11:08] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd4deee2-9670ca86.txt
+[23:11:09] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd58ea64-b1a8dcbb.jpg
+[23:11:11] ボックス 1 のクラスを変更しました。
+[23:11:11] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd58ea64-b1a8dcbb.txt
+[23:11:11] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd82c721-eb053ccb.jpg
+[23:11:17] ボックスを削除しました。
+[23:11:19] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd82c721-eb053ccb.txt
+[23:11:19] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cd95a6d6-4cf11505.jpg
+[23:11:21] ボックスを削除しました。
+[23:11:21] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cd95a6d6-4cf11505.txt
+[23:11:21] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cdd6222a-94e8fee3.jpg
+[23:11:24] ボックスを削除しました。
+[23:11:25] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cdd6222a-94e8fee3.txt
+[23:11:25] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ce51ab77-5480b68c.jpg
+[23:11:27] ボックスを削除しました。
+[23:11:28] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ce51ab77-5480b68c.txt
+[23:11:28] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ce8c9bba-ea69987e.jpg
+[23:11:31] ボックスを削除しました。
+[23:11:32] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ce8c9bba-ea69987e.txt
+[23:11:32] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cebef70b-fbe95ae2.jpg
+[23:11:34] ボックスを削除しました。
+[23:11:35] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cebef70b-fbe95ae2.txt
+[23:11:35] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\cf2f7f68-9f1b6bae.jpg
+[23:11:37] ボックスを削除しました。
+[23:11:39] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\cf2f7f68-9f1b6bae.txt
+[23:11:39] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d0ee43e7-c4b9d60f.jpg
+[23:11:43] ボックスを削除しました。
+[23:11:44] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d0ee43e7-c4b9d60f.txt
+[23:11:44] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d15925d8-738954c1.jpg
+[23:11:46] ボックスを削除しました。
+[23:11:49] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d15925d8-738954c1.txt
+[23:11:49] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d2e03edc-95d6bf7b.jpg
+[23:11:52] ボックスを削除しました。
+[23:11:54] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d2e03edc-95d6bf7b.txt
+[23:11:54] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d3211597-84236461.jpg
+[23:11:56] ボックスを削除しました。
+[23:11:57] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d3211597-84236461.txt
+[23:11:57] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d39ab3ad-ad553560.jpg
+[23:12:00] ボックスを削除しました。
+[23:12:01] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d39ab3ad-ad553560.txt
+[23:12:01] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d3d396ac-c3a6971d.jpg
+[23:12:04] ボックスを削除しました。
+[23:12:05] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d3d396ac-c3a6971d.txt
+[23:12:05] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d3ff7b7d-9ae477d7.jpg
+[23:12:07] ボックスを削除しました。
+[23:12:08] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d3ff7b7d-9ae477d7.txt
+[23:12:08] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d4f57b41-1deda5fb.jpg
+[23:12:10] ボックスを削除しました。
+[23:12:11] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d4f57b41-1deda5fb.txt
+[23:12:11] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d55c3a98-710a949a.jpg
+[23:12:14] ボックスを削除しました。
+[23:12:14] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d55c3a98-710a949a.txt
+[23:12:14] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d5959864-13a94fa2.jpg
+[23:12:17] ボックスを削除しました。
+[23:12:17] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d5959864-13a94fa2.txt
+[23:12:17] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d5d92b95-1dca2d8e.jpg
+[23:12:19] ボックスを削除しました。
+[23:12:19] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d5d92b95-1dca2d8e.txt
+[23:12:19] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d5f03fe7-acc77bd2.jpg
+[23:12:22] ボックスを削除しました。
+[23:12:22] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d5f03fe7-acc77bd2.txt
+[23:12:22] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d65b4132-60b31661.jpg
+[23:12:24] ボックスを削除しました。
+[23:12:25] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d65b4132-60b31661.txt
+[23:12:25] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d6b2fcf1-2b0d2d7f.jpg
+[23:12:28] ボックスを削除しました。
+[23:12:28] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d6b2fcf1-2b0d2d7f.txt
+[23:12:28] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d6ec0f38-bf7b6925.jpg
+[23:12:30] ボックスを削除しました。
+[23:12:31] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d6ec0f38-bf7b6925.txt
+[23:12:31] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d6f84977-068779f4.jpg
+[23:12:35] ボックスを削除しました。
+[23:12:36] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d6f84977-068779f4.txt
+[23:12:36] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d7020832-ffec501f.jpg
+[23:12:39] ボックスを削除しました。
+[23:12:39] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d7020832-ffec501f.txt
+[23:12:39] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d7886cd2-c5bdffd7.jpg
+[23:12:41] ボックスを削除しました。
+[23:12:41] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d7886cd2-c5bdffd7.txt
+[23:12:41] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d831ddcf-580189fc.jpg
+[23:12:50] ボックスを削除しました。
+[23:12:50] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d831ddcf-580189fc.txt
+[23:12:50] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d846a7c3-6a3be3d2.jpg
+[23:12:53] ボックス 2 のクラスを変更しました。
+[23:12:54] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d846a7c3-6a3be3d2.txt
+[23:12:54] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d84ca8a9-ab6392f9.jpg
+[23:12:58] ボックスを削除しました。
+[23:12:58] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d84ca8a9-ab6392f9.txt
+[23:12:58] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d8783606-a4fea696.jpg
+[23:13:02] ボックスを削除しました。
+[23:13:02] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d8783606-a4fea696.txt
+[23:13:02] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d8b19e41-7fcc591d.jpg
+[23:13:14] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d8b19e41-7fcc591d.txt
+[23:13:14] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\d99950fc-42633d04.jpg
+[23:13:18] ボックスを削除しました。
+[23:13:30] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\d99950fc-42633d04.txt
+[23:13:30] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\da60d471-504225dc.jpg
+[23:13:32] ボックスを削除しました。
+[23:13:37] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\da60d471-504225dc.txt
+[23:13:37] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\daab01ef-9fb76683.jpg
+[23:13:40] ボックスを削除しました。
+[23:13:44] ボックス 1 のクラスを変更しました。
+[23:13:46] ボックス 3 のクラスを変更しました。
+[23:14:28] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\daab01ef-9fb76683.txt
+[23:14:28] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\dac2a4d8-ed29facb.jpg
+[23:14:31] ボックスを削除しました。
+[23:14:32] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\dac2a4d8-ed29facb.txt
+[23:14:32] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\dacb1879-a91686f7.jpg
+[23:14:34] ボックスを削除しました。
+[23:14:35] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\dacb1879-a91686f7.txt
+[23:14:35] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\dad074a0-d7d6d018.jpg
+[23:14:41] ボックスを削除しました。
+[23:14:42] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\dad074a0-d7d6d018.txt
+[23:14:42] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\db5c6243-76eb74af.jpg
+[23:14:46] ボックスを削除しました。
+[23:14:47] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\db5c6243-76eb74af.txt
+[23:14:47] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\dc0bd980-076189f5.jpg
+[23:14:50] ボックスを削除しました。
+[23:14:50] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\dc0bd980-076189f5.txt
+[23:14:50] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\de63457d-58614621.jpg
+[23:14:53] ボックスを削除しました。
+[23:14:53] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\de63457d-58614621.txt
+[23:14:53] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e02c242e-043c1f93.jpg
+[23:14:55] ボックスを削除しました。
+[23:14:56] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e02c242e-043c1f93.txt
+[23:14:56] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e14deffd-b925b812.jpg
+[23:15:08] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e14deffd-b925b812.txt
+[23:15:08] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e1f9a002-a109be81.jpg
+[23:15:14] ボックス 4 のクラスを変更しました。
+[23:15:16] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e1f9a002-a109be81.txt
+[23:15:16] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e31a0dfc-8971d00c.jpg
+[23:15:18] ボックスを削除しました。
+[23:15:19] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e31a0dfc-8971d00c.txt
+[23:15:19] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e3670467-46b1b32f.jpg
+[23:15:21] ボックスを削除しました。
+[23:15:22] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e3670467-46b1b32f.txt
+[23:15:22] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e3e2acd7-7b83ae1d.jpg
+[23:15:30] ボックス 2 のクラスを変更しました。
+[23:15:32] ボックス 3 のクラスを変更しました。
+[23:15:34] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e3e2acd7-7b83ae1d.txt
+[23:15:34] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e40f8ed1-9d35f6b4.jpg
+[23:15:40] ボックスを削除しました。
+[23:15:41] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e40f8ed1-9d35f6b4.txt
+[23:15:41] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e41e47ca-c16338a8.jpg
+[23:15:44] ボックス 3 のクラスを変更しました。
+[23:15:45] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e41e47ca-c16338a8.txt
+[23:15:45] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e4fbdb30-743eea8d.jpg
+[23:15:47] ボックスを削除しました。
+[23:15:49] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e4fbdb30-743eea8d.txt
+[23:15:49] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e4fd9d6a-241221d4.jpg
+[23:15:52] ボックスを削除しました。
+[23:19:00] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e4fd9d6a-241221d4.txt
+[23:19:00] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e52cdb94-509ec56b.jpg
+[23:19:00] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e52cdb94-509ec56b.txt
+[23:19:00] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e58c360e-723047ef.jpg
+[23:19:01] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e58c360e-723047ef.txt
+[23:19:01] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e64b186f-6341d73c.jpg
+[23:19:02] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e58c360e-723047ef.jpg
+[23:19:02] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e52cdb94-509ec56b.jpg
+[23:19:05] ボックスを削除しました。
+[23:19:07] ボックスを削除しました。
+[23:19:08] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e52cdb94-509ec56b.txt
+[23:19:08] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e58c360e-723047ef.jpg
+[23:19:10] ボックスを削除しました。
+[23:19:11] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e58c360e-723047ef.txt
+[23:19:11] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e64b186f-6341d73c.jpg
+[23:19:14] ボックスを削除しました。
+[23:20:34] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e64b186f-6341d73c.txt
+[23:20:34] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e6eabd2d-8b047244.jpg
+[23:20:36] ボックスを削除しました。
+[23:20:38] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e6eabd2d-8b047244.txt
+[23:20:38] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e7296669-0ecb2831.jpg
+[23:20:40] ボックスを削除しました。
+[23:20:40] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e7296669-0ecb2831.txt
+[23:20:40] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e822bbc5-0a373fca.jpg
+[23:20:42] ボックスを削除しました。
+[23:20:44] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e822bbc5-0a373fca.txt
+[23:20:44] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e8c9fc75-4f8deaae.jpg
+[23:20:45] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e8c9fc75-4f8deaae.txt
+[23:20:45] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e91a1a6f-851be035.jpg
+[23:20:50] ボックスを削除しました。
+[23:20:50] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e91a1a6f-851be035.txt
+[23:20:50] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e950e9ad-1d7b09c0.jpg
+[23:20:54] ボックスを削除しました。
+[23:20:55] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e950e9ad-1d7b09c0.txt
+[23:20:55] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e955b76f-0460a69d.jpg
+[23:20:57] ボックスを削除しました。
+[23:20:57] ボックスを削除しました。
+[23:20:58] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e955b76f-0460a69d.txt
+[23:20:58] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e9a9ec75-dfdd1086.jpg
+[23:21:01] ボックスを削除しました。
+[23:21:02] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e9a9ec75-dfdd1086.txt
+[23:21:02] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\e9df60bc-0dc39179.jpg
+[23:21:18] ボックスを削除しました。
+[23:21:18] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\e9df60bc-0dc39179.txt
+[23:21:18] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ea1dce62-18b8795a.jpg
+[23:21:21] ボックスを削除しました。
+[23:21:21] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ea1dce62-18b8795a.txt
+[23:21:21] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ea244d67-acf8dbfd.jpg
+[23:21:24] ボックスを削除しました。
+[23:21:25] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ea244d67-acf8dbfd.txt
+[23:21:25] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ea264e3e-086ebee5.jpg
+[23:22:08] ボックスを削除しました。
+[23:22:08] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ea264e3e-086ebee5.txt
+[23:22:08] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\eac67edb-83d3c2a2.jpg
+[23:22:11] ボックスを削除しました。
+[23:22:12] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\eac67edb-83d3c2a2.txt
+[23:22:12] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\eadad54f-a109d7a4.jpg
+[23:22:14] ボックスを削除しました。
+[23:22:15] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\eadad54f-a109d7a4.txt
+[23:22:15] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\eadd94a6-623f8150.jpg
+[23:22:17] ボックスを削除しました。
+[23:22:18] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\eadd94a6-623f8150.txt
+[23:22:18] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\eb28b15c-facaf352.jpg
+[23:22:21] ボックスを削除しました。
+[23:22:23] ボックスを削除しました。
+[23:22:24] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\eb28b15c-facaf352.txt
+[23:22:24] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\eb55d7bf-e4b78ed3.jpg
+[23:22:27] ボックスを削除しました。
+[23:22:30] ボックス 4 のクラスを変更しました。
+[23:22:30] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\eb55d7bf-e4b78ed3.txt
+[23:22:31] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\eb5dc2bc-26adf13e.jpg
+[23:22:33] ボックスを削除しました。
+[23:22:33] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\eb5dc2bc-26adf13e.txt
+[23:22:33] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\eb9826a7-262893b3.jpg
+[23:22:43] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\eb9826a7-262893b3.txt
+[23:22:43] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ebacb22d-d822a57e.jpg
+[23:22:45] ボックスを削除しました。
+[23:22:48] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ebacb22d-d822a57e.txt
+[23:22:48] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ebb3a1db-9c2aa1ae.jpg
+[23:22:50] ボックスを削除しました。
+[23:22:51] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ebb3a1db-9c2aa1ae.txt
+[23:22:51] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ebbc2ce3-b5430827.jpg
+[23:22:53] ボックスを削除しました。
+[23:22:54] ボックスを削除しました。
+[23:22:54] ボックスを削除しました。
+[23:22:57] ボックスを削除しました。
+[23:23:01] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ebbc2ce3-b5430827.txt
+[23:23:01] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ebd23764-d07ba8f0.jpg
+[23:23:03] ボックスを削除しました。
+[23:23:09] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ebd23764-d07ba8f0.txt
+[23:23:09] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ebe97b26-5d603c65.jpg
+[23:23:13] ボックスを削除しました。
+[23:23:13] ボックスを削除しました。
+[23:23:14] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ebe97b26-5d603c65.txt
+[23:23:15] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ec8bdf71-ada3072b.jpg
+[23:23:17] ボックスを削除しました。
+[23:23:18] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ec8bdf71-ada3072b.txt
+[23:23:18] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ecd62363-3de58884.jpg
+[23:23:19] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ec8bdf71-ada3072b.jpg
+[23:23:23] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ec8bdf71-ada3072b.txt
+[23:23:23] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ecd62363-3de58884.jpg
+[23:23:26] ボックスを削除しました。
+[23:23:27] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ecd62363-3de58884.txt
+[23:23:27] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ed5547d8-fd41f2dd.jpg
+[23:23:31] ボックスを削除しました。
+[23:23:33] ボックス 2 のクラスを変更しました。
+[23:23:37] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ed5547d8-fd41f2dd.txt
+[23:23:37] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ed6bf160-d81912dd.jpg
+[23:23:38] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ed5547d8-fd41f2dd.jpg
+[23:23:39] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ed5547d8-fd41f2dd.txt
+[23:23:39] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ed6bf160-d81912dd.jpg
+[23:23:41] ボックスを削除しました。
+[23:23:42] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ed6bf160-d81912dd.txt
+[23:23:42] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ed74c4c4-2dfe883b.jpg
+[23:24:21] ボックスを削除しました。
+[23:24:22] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ed74c4c4-2dfe883b.txt
+[23:24:22] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ee18eab3-11737490.jpg
+[23:24:24] ボックスを削除しました。
+[23:24:37] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ee18eab3-11737490.txt
+[23:24:37] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\ef8591a3-ef2bdb86.jpg
+[23:24:38] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\ef8591a3-ef2bdb86.txt
+[23:24:38] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\efa28823-eb4aa7de.jpg
+[23:24:44] 新規ボックス (not_approaching) を追加しました。
+[23:24:47] ボックス 2 のクラスを変更しました。
+[23:24:48] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\efa28823-eb4aa7de.txt
+[23:24:48] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\efb139a3-44ea3234.jpg
+[23:24:52] ボックス 3 のクラスを変更しました。
+[23:24:52] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\efb139a3-44ea3234.txt
+[23:24:53] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\f2bda424-ff817e9e.jpg
+[23:24:55] ボックスを削除しました。
+[23:24:56] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\f2bda424-ff817e9e.txt
+[23:24:56] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\f2e65d2f-81aa3dac.jpg
+[23:24:59] ボックス 3 のクラスを変更しました。
+[23:25:00] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\f2e65d2f-81aa3dac.txt
+[23:25:00] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\f2eb4f2f-a4d973c1.jpg
+[23:25:04] ボックス 6 のクラスを変更しました。
+[23:25:07] 新規ボックス (not_approaching) を追加しました。
+[23:25:08] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\f2eb4f2f-a4d973c1.txt
+[23:25:08] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\f455c1ed-9260af59.jpg
+[23:25:13] ボックスを削除しました。
+[23:25:14] ボックスを削除しました。
+[23:25:16] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\f455c1ed-9260af59.txt
+[23:25:16] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\f5bab8c9-7c27c60b.jpg
+[23:25:18] ボックスを削除しました。
+[23:25:20] ボックスを削除しました。
+[23:25:21] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\f5bab8c9-7c27c60b.txt
+[23:25:21] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\f5dcfa82-a41151be.jpg
+[23:25:24] ボックスを削除しました。
+[23:25:34] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\f5dcfa82-a41151be.txt
+[23:25:34] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\f7f1aab2-35088a41.jpg
+[23:25:38] ボックスを削除しました。
+[23:25:39] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\f7f1aab2-35088a41.txt
+[23:25:39] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\fcc52333-c333c777.jpg
+[23:25:41] ボックスを削除しました。
+[23:25:44] ボックスを削除しました。
+[23:25:45] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\fcc52333-c333c777.txt
+[23:25:45] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\fd20517d-28f4a270.jpg
+[23:25:49] ボックス 1 のクラスを変更しました。
+[23:25:50] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\fd20517d-28f4a270.txt
+[23:25:50] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\fd2f045a-81b9500f.jpg
+[23:25:53] ボックス 3 のクラスを変更しました。
+[23:25:53] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\fd2f045a-81b9500f.txt
+[23:25:53] 表示中: C:/Users/Kawai_Lab/Documents/12 create_datasets_ver3/bdd100k_images_100k/100k/test\fd83a597-399a92c7.jpg
+[23:27:19] ボックスを削除しました。
+[23:27:21] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\fd83a597-399a92c7.txt
+[23:27:23] アノテーション保存: C:\Users\Kawai_Lab\Documents\12 create_datasets_ver3\bdd100k_images_100k\100k\labels\fd83a597-399a92c7.txt

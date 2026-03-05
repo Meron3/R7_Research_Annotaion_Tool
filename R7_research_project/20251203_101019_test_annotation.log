@@ -1,0 +1,23 @@
+[10:10:20] ★目標達成！Congratulations!★
+[10:10:20] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c25acd-cfd4648b.jpg
+[10:10:21] 前回の作業状態を復元しました (annotation): C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/R7_research_project\.test_session.json
+[10:10:28] 自動保存間隔を 5分 に設定しました。
+[10:10:30] プロジェクトを途中保存しました: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/R7_research_project\.test_session.json
+[10:10:41] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8c25acd-cfd4648b.txt
+[10:10:41] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c25acd-f1bbf853.jpg
+[10:10:44] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8c25acd-f1bbf853.txt
+[10:10:44] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c268d7-457ac185.jpg
+[10:10:48] ボックスを削除しました。
+[10:10:49] ボックスを削除しました。
+[10:10:58] 新規ボックス (not_approaching) を追加しました。
+[10:11:04] アノテーション保存: C:\Users\Kawai_Lab\Documents\11 create_datasets_ver2\bdd100k_images_100k\100k\labels\e8c268d7-457ac185.txt
+[10:11:04] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c309cc-316ca969.jpg
+[10:11:18] ボックスを削除しました。
+[10:11:20] 元に戻しました (Ctrl+Z)。
+[10:11:25] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c268d7-457ac185.jpg
+[10:11:25] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c309cc-316ca969.jpg
+[10:11:26] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c268d7-457ac185.jpg
+[10:11:26] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c309cc-316ca969.jpg
+[10:11:27] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c52f8d-325ba0a6.jpg
+[10:11:28] 表示中: C:/Users/Kawai_Lab/Documents/11 create_datasets_ver2/bdd100k_images_100k/100k/test\e8c309cc-316ca969.jpg
+[10:11:46] 自動保存間隔を 5分 に設定しました。
